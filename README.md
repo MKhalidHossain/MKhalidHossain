@@ -38,9 +38,9 @@
 
 **Mobile Application Engineer** building cross-platform iOS and Android apps that ship to the store and stay in production.
 
-I'm a Mobile Application Engineer with **3+ years** of Flutter experience and **20+ production apps** built — **10+ live** on the App Store and Google Play.
+I'm a Mobile Application Engineer with **3+ years** of Flutter experience and **20+ production apps** built  **10+ live** on the App Store and Google Play.
 
-Right now I'm at **Flutter Developer (Software Team)** at **Maktro Electronics (NOJOR)**, since **22 Sep 2026** — building **NOJOR Camera** and **NOJOR CarCam**.
+Right now I'm at **Flutter Developer (Software Team)** at **Maktro Electronics (NOJOR)**, since **22 Sep 2026**  building **NOJOR Camera** and **NOJOR CarCam**.
 
 Open to international and remote mobile engineering roles, and open to relocation to Europe.
 
